@@ -1,1 +1,36 @@
 Welcome to the SQLiteProvider wiki!
+
+This project is made of three modules:
+
+'core' - holding the actual library code for you to use
+
+'acceptance' - this is an Android acceptance test project with tests related to the core
+
+'demo' - an Android project showing a demonstration of the various uses of the core library
+
+Quick Start:
+
+1 ) Create a content provider that extends novoda.lib.sqliteprovider.provider.SQLiteContentProviderImpl
+
+2 ) Add an authority to that provider
+
+     import novoda.lib.sqliteprovider.provider.SQLiteContentProviderImpl;
+
+     public class FireworkProvider extends SQLiteContentProviderImpl {
+
+	     public static final String AUTHORITY = "content://com.novoda.demo/";
+
+     }
+
+3 ) Register your provider with the Android System in your AndroidManifest
+
+     <provider
+      android:name="com.novoda.sqliteprovider.demo.provider.FireworkProvider"
+      android:authorities="com.novoda.demo"
+      android:exported="false" />
+
+4) Use the content provider with a URI to query your database
+
+     Context.getContentResolver().query(Uri.parse("content://com.novoda.demo/fireworks/1"));
+
+If you get stuck refer to the demo project or the acceptance tests.
