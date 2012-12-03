@@ -48,3 +48,7 @@ The Sonar build health (static code analysis) can be seen here: [SQLiteProvider 
 ## Adding SQLiteProvider to your Maven project
 
 1) TODO
+
+## Licensing
+
+* Android SQLiteProvider Library Project is licensenced under [Apache 2](/Apache2)
