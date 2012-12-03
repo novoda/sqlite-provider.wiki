@@ -2,7 +2,7 @@
 
 ## SQLiteProvider usage
 
-* See [README](https://github.com/novoda/SQLiteProvider/blob/master/README.md)document
+* See [README](https://github.com/novoda/SQLiteProvider/blob/master/README.md) document
 
 ## This project is made of three modules:
 
