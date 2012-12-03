@@ -33,6 +33,8 @@
 
      Context.getContentResolver().query(Uri.parse("content://com.novoda.demo/fireworks/1"));
 
+The above would return you a Cursor pointing to the row in the fireworks table with the primary key of 1
+
 ## If you get stuck refer to the demo project or the acceptance tests.
 
 The status of the build can be seen here: [SQLiteProvider on Jenkins](http://ci.novoda.com/job/SQLiteProvider/)
