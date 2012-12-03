@@ -48,6 +48,12 @@ The Sonar build health (static code analysis) can be seen here: [SQLiteProvider 
 
 ## Adding SQLiteProvider to your Maven project
 
+    <dependency>
+      <groupId>com.novoda</groupId>
+      <artifactId>sqliteprovider</artifactId>
+      <version>0.0.2-SNAPSHOT</version>
+    </dependency>
+
 1) TODO
 
 ## Licensing
