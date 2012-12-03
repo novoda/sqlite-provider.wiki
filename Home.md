@@ -51,4 +51,4 @@ The Sonar build health (static code analysis) can be seen here: [SQLiteProvider 
 
 ## Licensing
 
-* Android SQLiteProvider Library Project is licensenced under [Apache 2](/Apache2)
+* Android SQLiteProvider Library Project is licensed under [Apache 2](/novoda/SQLiteProvider/wiki/Apache2)
