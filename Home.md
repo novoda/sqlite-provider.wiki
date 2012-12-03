@@ -1,12 +1,12 @@
-Welcome to the SQLiteProvider wiki!
+# Welcome to the SQLiteProvider wiki!
 
 This project is made of three modules:
 
-'core' - holding the actual library code for you to use
+'[core](https://github.com/novoda/SQLiteProvider/tree/master/core)' - holding the actual library code for you to use
 
-'acceptance' - this is an Android acceptance test project with tests related to the core
+'[acceptance](https://github.com/novoda/SQLiteProvider/tree/master/acceptance)' - this is an Android acceptance test project with tests related to the core
 
-'demo' - an Android project showing a demonstration of the various uses of the core library
+'[demo](https://github.com/novoda/SQLiteProvider/tree/master/demo)' - an Android project showing a demonstration of the various uses of the core library
 
 Quick Start:
 
@@ -33,4 +33,8 @@ Quick Start:
 
      Context.getContentResolver().query(Uri.parse("content://com.novoda.demo/fireworks/1"));
 
-If you get stuck refer to the demo project or the acceptance tests.
+## If you get stuck refer to the demo project or the acceptance tests.
+
+The status of the build can be seen here: [SQLiteProvider on Jenkins](http://ci.novoda.com/job/SQLiteProvider/)
+
+The Sonar build health (static code analysis) can be seen here: [SQLiteProvider on Sonar](http://sonar.novoda.com/dashboard/index/1007)
