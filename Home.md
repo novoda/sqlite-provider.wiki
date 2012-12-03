@@ -43,4 +43,4 @@ The Sonar build health (static code analysis) can be seen here: [SQLiteProvider 
 
 ## Adding SQLiteProvider to your Maven project
 
-1) 
+1) TODO
