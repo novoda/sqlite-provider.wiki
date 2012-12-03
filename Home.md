@@ -40,7 +40,7 @@
 The above would return you a Cursor pointing to the row in the fireworks table with the primary key of 1
 
 ## If you get stuck refer to the demo project or the acceptance tests.
-## There are also [core unit tests](https://github.com/novoda/SQLiteProvider/blob/master/core/src/test/java/novoda/lib/sqliteprovider/provider/SQLiteProviderLocalTest.java) you may find usefull
+**There are also [core unit tests](https://github.com/novoda/SQLiteProvider/blob/master/core/src/test/java/novoda/lib/sqliteprovider/provider/SQLiteProviderLocalTest.java) you may find useful**
 
 The status of the build can be seen here: [SQLiteProvider on Jenkins](http://ci.novoda.com/job/SQLiteProvider/)
 
