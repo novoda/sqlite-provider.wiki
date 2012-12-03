@@ -1,14 +1,14 @@
 # Welcome to the SQLiteProvider wiki!
 
-This project is made of three modules:
+## This project is made of three modules:
 
-'[core](https://github.com/novoda/SQLiteProvider/tree/master/core)' - holding the actual library code for you to use
+* '[core](https://github.com/novoda/SQLiteProvider/tree/master/core)' - holding the actual library code for you to use
 
-'[acceptance](https://github.com/novoda/SQLiteProvider/tree/master/acceptance)' - this is an Android acceptance test project with tests related to the core
+* '[acceptance](https://github.com/novoda/SQLiteProvider/tree/master/acceptance)' - this is an Android acceptance test project with tests related to the core
 
-'[demo](https://github.com/novoda/SQLiteProvider/tree/master/demo)' - an Android project showing a demonstration of the various uses of the core library
+* '[demo](https://github.com/novoda/SQLiteProvider/tree/master/demo)' - an Android project showing a demonstration of the various uses of the core library
 
-Quick Start:
+## Quick Start:
 
 1 ) Create a content provider that extends novoda.lib.sqliteprovider.provider.SQLiteContentProviderImpl
 
