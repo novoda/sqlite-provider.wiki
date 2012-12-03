@@ -1,5 +1,9 @@
 # Welcome to the SQLiteProvider wiki!
 
+## SQLiteProvider usage
+
+* See [README](https://github.com/novoda/SQLiteProvider/blob/master/README.md)document
+
 ## This project is made of three modules:
 
 * '[core](https://github.com/novoda/SQLiteProvider/tree/master/core)' - holding the actual library code for you to use
