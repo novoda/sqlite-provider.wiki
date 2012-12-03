@@ -40,3 +40,7 @@ The above would return you a Cursor pointing to the row in the fireworks table w
 The status of the build can be seen here: [SQLiteProvider on Jenkins](http://ci.novoda.com/job/SQLiteProvider/)
 
 The Sonar build health (static code analysis) can be seen here: [SQLiteProvider on Sonar](http://sonar.novoda.com/dashboard/index/1007)
+
+## Adding SQLiteProvider to your Maven project
+
+1) 
