@@ -50,7 +50,7 @@ The Sonar build health (static code analysis) can be seen here: [SQLiteProvider 
 
     <dependency>
       <groupId>com.novoda</groupId>
-      <artifactId>sqliteprovider</artifactId>
+      <artifactId>sqliteprovider-core</artifactId>
       <version>1.0.0-SNAPSHOT</version>
     </dependency>
 
