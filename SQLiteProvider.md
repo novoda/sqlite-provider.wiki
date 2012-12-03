@@ -1,6 +1,6 @@
 # Welcome to the SQLiteProvider wiki!
 
-## SQLiteProvider usage
+## Usage
 
 * See [README](https://github.com/novoda/SQLiteProvider/blob/master/README.md) document
 
