@@ -24,11 +24,13 @@
      1_My_Setup_File.sql :
 
      CREATE TABLE 'shop' (_id INTEGER PRIMARY KEY AUTOINCREMENT, name TEXT, postcode TEXT);
-     INSERT INTO 'shop' (name, postcode) VALUES ("TheBigBang Shop", "L300RA")
+     INSERT INTO 'shop' (name, postcode) VALUES ("TheBigBang Shop", "L300RA");
 
 3 ) to update the database create a new file and increment your version number
 
      2_My_Database_Changes.sql
+
+     UPDATE shop SET postcode="N17BJ" WHERE name='TheBigBang Shop';
 
 Alternatively if you don't create an SQL file you can create your database programatically with the normal [Android librarys](http://developer.android.com/reference/android/database/sqlite/SQLiteDatabase.html) ( _n.b._ this is what the SQLiteProvider library is doing for you automagically.
 
