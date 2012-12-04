@@ -30,7 +30,7 @@
 
      2_My_Database_Changes.sql
 
-Alternatively if you don't create an SQL file you can create your database programatically with the normal [Android librarys](http://developer.android.com/reference/android/database/sqlite/SQLiteDatabase.html) ( _n.b._ this is what the SQLiteProvider library is doing for you in the background.
+Alternatively if you don't create an SQL file you can create your database programatically with the normal [Android librarys](http://developer.android.com/reference/android/database/sqlite/SQLiteDatabase.html) ( _n.b._ this is what the SQLiteProvider library is doing for you automagically.
 
 ### Querying
 
