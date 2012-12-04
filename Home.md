@@ -21,14 +21,14 @@
 
 2 ) Pre-pend this SQL file with a version number (this will be your database version number)
 
-     1_My_Setup_File.sql :
+>     1_My_Setup_File.sql :
 
      CREATE TABLE 'shop' (_id INTEGER PRIMARY KEY AUTOINCREMENT, name TEXT, postcode TEXT);
      INSERT INTO 'shop' (name, postcode) VALUES ("TheBigBang Shop", "L300RA");
 
 3 ) to update the database create a new file and increment your version number
 
-     2_My_Database_Changes.sql
+>     2_My_Database_Changes.sql
 
      UPDATE shop SET postcode="N17BJ" WHERE name='TheBigBang Shop';
 
