@@ -19,7 +19,7 @@
 
 1 ) Create an SQL file and place it in _YourAndroidApp/assets/migrations_
 
-2 ) Pre-pend this SQL file with a version number
+2 ) Pre-pend this SQL file with a version number (this will be your database version number)
 
      1_My_Setup_File.sql :
 
