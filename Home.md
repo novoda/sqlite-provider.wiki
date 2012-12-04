@@ -21,7 +21,7 @@
 
 2 ) Pre-pend this SQL file with a version number (this will be your database version number)
 
->     1_My_Setup_File.sql :
+>     1_My_Setup_File.sql
 
      CREATE TABLE 'shop' (_id INTEGER PRIMARY KEY AUTOINCREMENT, name TEXT, postcode TEXT);
      INSERT INTO 'shop' (name, postcode) VALUES ("TheBigBang Shop", "L300RA");
