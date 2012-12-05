@@ -12,6 +12,7 @@
 * '[acceptance](https://github.com/novoda/SQLiteProvider/tree/master/acceptance)' - this is an Android acceptance test project with tests related to the core
 
 * '[demo](https://github.com/novoda/SQLiteProvider/tree/master/demo)' - an Android project showing a demonstration of the various uses of the core library
+    * [Google Play - SQLiteProvider Demo App](https://play.google.com/store/apps/details?id=com.novoda.sqliteprovider.demo)
 
 ## Quick Start:
 
