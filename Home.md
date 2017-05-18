@@ -24,14 +24,18 @@
 
 >     1_My_Setup_File.sql
 
-     CREATE TABLE 'shop' (_id INTEGER PRIMARY KEY AUTOINCREMENT, name TEXT, postcode TEXT);
-     INSERT INTO 'shop' (name, postcode) VALUES ("TheBigBang Shop", "L300RA");
+``` sql
+CREATE TABLE 'shop' (_id INTEGER PRIMARY KEY AUTOINCREMENT, name TEXT, postcode TEXT);
+INSERT INTO 'shop' (name, postcode) VALUES ("TheBigBang Shop", "L300RA");
+```
 
 3 ) to update the database create a new file and increment your version number
 
 >     2_My_Database_Changes.sql
 
-     UPDATE shop SET postcode="N17BJ" WHERE name='TheBigBang Shop';
+``` sql
+UPDATE shop SET postcode="N17BJ" WHERE name='TheBigBang Shop';
+```
 
 Alternatively if you don't create an SQL file you can create your database programatically with the normal [Android librarys](http://developer.android.com/reference/android/database/sqlite/SQLiteDatabase.html) ( _n.b._ this is what the SQLiteProvider library is doing for you automagically.
 
@@ -41,24 +45,30 @@ Alternatively if you don't create an SQL file you can create your database progr
 
 2 ) Add an authority to that provider
 
-     import novoda.lib.sqliteprovider.provider.SQLiteContentProviderImpl;
+``` java
+import novoda.lib.sqliteprovider.provider.SQLiteContentProviderImpl;
 
-     public class FireworkProvider extends SQLiteContentProviderImpl {
+public class FireworkProvider extends SQLiteContentProviderImpl {
 
-	     public static final String AUTHORITY = "content://com.novoda.demo/";
+    public static final String AUTHORITY = "content://com.novoda.demo/";
 
-     }
+}
+```
 
 3 ) Register your provider with the Android System in your AndroidManifest
 
-     <provider
-      android:name="com.novoda.sqliteprovider.demo.provider.FireworkProvider"
-      android:authorities="com.novoda.demo"
-      android:exported="false" />
+``` xml
+<provider
+    android:name="com.novoda.sqliteprovider.demo.provider.FireworkProvider"
+    android:authorities="com.novoda.demo"
+    android:exported="false" />
+```
 
 4) Use the content provider with a URI to query your database
 
-     Context.getContentResolver().query(Uri.parse("content://com.novoda.demo/fireworks/1"));
+``` java
+Context.getContentResolver().query(Uri.parse("content://com.novoda.demo/fireworks/1"));
+```
 
 The above would return you a Cursor pointing to the row in the fireworks table with the primary key of 1
 
@@ -71,11 +81,13 @@ The Sonar build health (static code analysis) can be seen here: [SQLiteProvider 
 
 ## Adding SQLiteProvider to your Maven project
 
-    <dependency>
-      <groupId>com.novoda</groupId>
-      <artifactId>sqliteprovider-core</artifactId>
-      <version>1.0.0-SNAPSHOT</version>
-    </dependency>
+``` xml
+<dependency>
+    <groupId>com.novoda</groupId>
+    <artifactId>sqliteprovider-core</artifactId>
+    <version>1.0.0-SNAPSHOT</version>
+</dependency>
+```
 
 1) TODO
 
